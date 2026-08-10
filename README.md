@@ -1,0 +1,1 @@
+# ML-capstone_Capcut_ai_adoption
